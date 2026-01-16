@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Skills Set</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+    <div class="container">
+        <!-- Form Section -->
+        <div class="form-section">
+            <h1>MY SKILLS SET</h1>
+            
+            <form id="skillsForm">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" placeholder="Full-Name Eg: Nadia Njoroge" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="age">Age:</label>
+                    <input type="number" id="age" placeholder="Age Eg: 18">
+                </div>
+                
+                <hr>
+                
+                <h2>Skills:</h2>
+                
+                <div class="skills-container">
+                    <div class="skill-item">
+                        <input type="checkbox" id="javascript" name="skills" value="JavaScript">
+                        <label class="skill-name" for="javascript">JavaScript</label>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <input type="checkbox" id="python" name="skills" value="Python">
+                        <label class="skill-name" for="python">Python</label>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <input type="checkbox" id="html" name="skills" value="HTML">
+                        <label class="skill-name" for="html">HTML</label>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <input type="checkbox" id="css" name="skills" value="CSS">
+                        <label class="skill-name" for="css">CSS</label>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <input type="checkbox" id="react" name="skills" value="React.JS">
+                        <label class="skill-name" for="react">React.JS</label>
+                    </div>
+                </div>
+                
+                <button type="submit" class="submit-btn">Submit</button>
+            </form>
+        </div>
+        
+        <!-- Result Section -->
+        <div class="result-section">
+            <h2 class="result-title">Your Skills Profile</h2>
+            <div id="result" class="result-text">
+                <p class="placeholder-text">Your profile will appear here after submission</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+
+</html>
